@@ -1,0 +1,3 @@
+joined_power_bloc = {
+	icon = "gfx/interface/icons/modifiers/diplomacy_positive.dds"
+}

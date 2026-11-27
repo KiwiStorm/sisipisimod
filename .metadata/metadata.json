@@ -1,0 +1,12 @@
+{
+  "name" : "Sissi Pissi MP Mod",
+	"id" : "12987",
+  "version" : "1.0",
+  "supported_game_version" : "1.15.*",
+  "short_description" : "Several combined mods for MP games",
+  "tags" : ["Multiplayer"],
+  "relationships" : [],
+  "game_custom_data" : {
+    "multiplayer_synchronized" : true
+  }
+}

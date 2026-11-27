@@ -1,0 +1,25 @@
+﻿INJECT:infamy_reputable = {
+	country_influence_mult = 0.05
+	state_trade_advantage_mult = 0.05
+}
+
+INJECT:infamy_infamous = {
+	country_loan_interest_rate_add = 0.01
+	country_loan_interest_rate_mult = 0.1
+	country_influence_mult = -0.05
+	state_trade_advantage_mult = -0.05
+}
+
+INJECT:infamy_notorious = {
+	country_loan_interest_rate_add = 0.02
+	country_loan_interest_rate_mult = 0.1
+	country_influence_mult = -0.15
+	state_trade_advantage_mult = -0.15
+}
+
+INJECT:infamy_pariah = {
+	country_loan_interest_rate_add = 0.04
+	country_loan_interest_rate_mult = 0.20
+	country_influence_mult = -0.4
+	state_trade_advantage_mult = -0.4
+}

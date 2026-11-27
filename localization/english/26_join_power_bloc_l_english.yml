@@ -1,0 +1,5 @@
+﻿l_english:
+  join_power_bloc_action:0 "Request to Join Power Bloc"
+  join_power_bloc_desc:0 "Allows you to request joining the target country's power bloc. AI will consider joining only if they meet normal game conditions."
+  joined_power_bloc:0 "Joined Power Bloc"
+  joined_power_bloc_desc:0 "This country has recently joined a power bloc."
